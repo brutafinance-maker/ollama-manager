@@ -1,0 +1,6 @@
+{
+  "name": "AI Token Manager",
+  "description": "Dashboard for managing AI service accounts, API keys, and token usage with local persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

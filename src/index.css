@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-primary: #3b82f6;
+  --color-brand-secondary: #8b5cf6;
+}
+
+@layer base {
+  body {
+    @apply bg-[#09090b] text-[#fafafa] font-sans;
+  }
+}
+
+.glass-card {
+  @apply bg-[#18181b]/50 border border-[#27272a] backdrop-blur-sm rounded-xl;
+}
+
+.input-field {
+  @apply bg-[#18181b] border border-[#27272a] rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-brand-primary/50 transition-all;
+}
+
+.btn-primary {
+  @apply bg-brand-primary hover:bg-blue-600 text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors cursor-pointer;
+}
+
+.btn-secondary {
+  @apply bg-[#27272a] hover:bg-[#3f3f46] text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors cursor-pointer;
+}
+
